@@ -1,7 +1,7 @@
 def max_sub_num(num,length):
-    best=s[:length]
-    for i in range(len(s)-k+1):
-        temp=s[i:i+k]
+    best=num[:length]
+    for i in range(len(num)-length+1):
+        temp=num[i:i+length]
         best=max(best,temp)
     return best
 s=input()
