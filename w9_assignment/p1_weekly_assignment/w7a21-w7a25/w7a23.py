@@ -15,4 +15,4 @@ def delimiting(txt):
     return names
 line=input()
 res=delimiting(line)
-print(res)
+print(len(res))
