@@ -1,9 +1,6 @@
 str=input().split()
-freq={}
+res=[]
 for word in str:
-    freq[word]=freq.get(word,0)+1
-for i in range(len(str)-1,-1,-1):
-    if freq[str[i]]!=1:
-        freq[str[i]]-=1
-        str.pop(i)
-print(str)
+    if not res or res[-1]!=word:
+        res.append(word)
+print(res)
