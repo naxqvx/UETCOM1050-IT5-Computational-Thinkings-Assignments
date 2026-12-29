@@ -7,7 +7,7 @@ class Account:
         return self.balance
 class SavingAccount(Account):
     def __init__(self, balance, rate):
-        self.balance = balance
+        super().__init__(balance)
         self.rate = rate
     def add_interest(self):
         self.balance += self.balance * self.rate
