@@ -6,8 +6,7 @@ class Employee:
         return self.salary
 class Manager(Employee):
     def __init__(self, name, salary, bonus):
-        self.name = name
-        self.salary = salary
+        super().__init__(name, salary)
         self.bonus = bonus
     def income(self):
         return int(self.salary) + int(self.bonus)
