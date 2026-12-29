@@ -4,8 +4,7 @@ class Product:
         self.price = price
 class DiscountProduct(Product):
     def __init__(self, name, price, percent):
-        self.name = name
-        self.price = price
+        super().__init__(name, price)
         self.percent = percent
     def final_price(self):
         self.price *= (100 - self.percent) / 100
