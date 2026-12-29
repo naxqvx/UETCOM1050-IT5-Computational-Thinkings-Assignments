@@ -6,9 +6,8 @@ class Person:
         return self.name, self.age
 class Student(Person):
     def __init__(self, name, age, school):
-            self.name = name
-            self.age = age
-            self.school = school
+        super().__init__(name, age)
+        self.school = school
     def describe(self):
         return self.name, self.age, self.school
 obj = input()
